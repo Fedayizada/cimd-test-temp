@@ -1,0 +1,1 @@
+{"token_endpoint_auth_method":"none","client_name":"Fresh CIMD Test Agent","response_types":["code"],"grant_types":["authorization_code","refresh_token"],"client_id":"https://fedayizada.github.io/cimd-test-temp/client.json","redirect_uris":["http://localhost/callback"]}
