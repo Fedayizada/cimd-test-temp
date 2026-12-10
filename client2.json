@@ -1,0 +1,1 @@
+{"token_endpoint_auth_method":"none","client_name":"Optimal Blue Test Agent 2 (unapproved)","redirect_uris":["http://localhost:8765/callback"],"client_id":"https://fedayizada.github.io/cimd-test-temp/client2.json","response_types":["code"],"client_uri":"https://fedayizada.github.io/cimd-test-temp/","grant_types":["authorization_code","refresh_token"]}
